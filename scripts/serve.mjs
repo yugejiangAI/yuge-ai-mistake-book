@@ -6,7 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const port = Number(process.argv[2] || 4173);
+const port = Number(process.env.PORT || process.argv[2] || 4173);
+const host = process.env.HOST || '0.0.0.0';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -42,6 +43,6 @@ http.createServer((req, res) => {
       'Cache-Control': 'no-cache',
     }).end(data);
   });
-}).listen(port, '127.0.0.1', () => {
-  console.log(`裕哥AI错题本已启动：http://127.0.0.1:${port}/`);
+}).listen(port, host, () => {
+  console.log(`裕哥AI错题本已启动：http://${host}:${port}/`);
 });

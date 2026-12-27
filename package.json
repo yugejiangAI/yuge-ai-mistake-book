@@ -5,7 +5,7 @@
   "type": "module",
   "description": "裕哥AI错题本 · AI 错题学习工作台（零构建，GitHub Pages 可直接上线）",
   "scripts": {
-    "start": "node scripts/serve.mjs 4173",
+    "start": "node scripts/serve.mjs",
     "test": "node tests/run.mjs"
   },
   "license": "MIT"
