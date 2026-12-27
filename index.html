@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>裕哥AI错题本 · AI 错题学习工作台</title>
+  <meta name="description" content="拍照整理错题、分析错因、AI 一对一引导式辅导与互动黑板，给孩子自己的学习空间。">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" id="brand-home" role="button" tabindex="0">
+      <img src="assets/icon.svg" alt="" width="38" height="38">
+      <div>
+        <div class="brand-title">裕哥AI错题本</div>
+        <div class="brand-sub">错题 · 引导 · 互动黑板</div>
+      </div>
+    </div>
+    <nav class="nav" id="main-nav" aria-label="主导航">
+      <button class="nav-btn active" data-tab="mistakes">📚 错题本</button>
+      <button class="nav-btn" data-tab="teacher">👩‍🏫 AI 老师</button>
+      <button class="nav-btn" data-tab="practice">✏️ 举一反三</button>
+      <button class="nav-btn" data-tab="review">🗓️ 复习计划</button>
+      <button class="nav-btn" data-tab="knowledge">🗺️ 知识点地图</button>
+    </nav>
+    <button class="btn ghost settings-btn" id="open-settings">⚙️ 设置 · AI 老师</button>
+  </header>
+
+  <main id="view" class="view" aria-live="polite"></main>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="assertive"></div>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

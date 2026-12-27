@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "student": { "name": "同学", "grade": "小学五年级" },
+  "settings": { "api": { "baseUrl": "", "model": "", "key": "", "visionModel": "" }, "theme": "light" },
+  "mistakes": [
+    {
+      "id": "sample_m1",
+      "createdAt": "2026-12-21T10:20:00",
+      "updatedAt": "2026-12-21T10:20:00",
+      "subject": "数学",
+      "grade": "小学五年级",
+      "chapter": "分数的加减法",
+      "knowledgePoints": ["分数加法", "通分"],
+      "question": "1/2 + 1/3 = ?",
+      "studentAnswer": "2/5",
+      "correctAnswer": "5/6",
+      "solution": "1/2 和 1/3 的分母不同，分数单位不一样，不能直接相加。先通分：1/2 = 3/6，1/3 = 2/6，所以 3/6 + 2/6 = 5/6。",
+      "imageDataUrl": "",
+      "source": "demo",
+      "status": "pending",
+      "cause": {
+        "type": "分子分母分别相加（未通分）",
+        "evidence": "原答案 2/5 的分子 = 1+1，分母 = 2+3，说明孩子把两个不同分数单位的分数直接按整数相加",
+        "confirmed": true,
+        "note": "孩子自己确认：当时以为直接上下相加就行"
+      },
+      "review": { "stage": 1, "nextAt": "2026-12-27", "lastAt": "2026-12-23", "history": ["2026-12-23"] }
+    },
+    {
+      "id": "sample_m2",
+      "createdAt": "2026-12-25T10:20:00",
+      "updatedAt": "2026-12-25T10:20:00",
+      "subject": "数学",
+      "grade": "小学五年级",
+      "chapter": "分数的加减法",
+      "knowledgePoints": ["分数加法", "通分"],
+      "question": "2/3 + 1/4 = ?",
+      "studentAnswer": "3/7",
+      "correctAnswer": "11/12",
+      "solution": "2/3 和 1/4 的分母不同，最小公倍数是 12。2/3 = 8/12，1/4 = 3/12，所以 8/12 + 3/12 = 11/12。",
+      "imageDataUrl": "",
+      "source": "demo",
+      "status": "pending",
+      "cause": {
+        "type": "分子分母分别相加（未通分）",
+        "evidence": "原答案 3/7 的分子 = 2+1，分母 = 3+4，与 1/2+1/3 的错误模式一致",
+        "confirmed": false,
+        "note": ""
+      },
+      "review": { "stage": 0, "nextAt": "2026-12-27", "lastAt": null, "history": [] }
+    },
+    {
+      "id": "sample_m3",
+      "createdAt": "2026-12-27T10:20:00",
+      "updatedAt": "2026-12-27T10:20:00",
+      "subject": "数学",
+      "grade": "小学五年级",
+      "chapter": "分数的加减法",
+      "knowledgePoints": ["分数加法", "通分"],
+      "question": "3/5 + 1/4 = ?",
+      "studentAnswer": "4/9",
+      "correctAnswer": "17/20",
+      "solution": "5 和 4 的最小公倍数是 20。3/5 = 12/20，1/4 = 5/20，所以 12/20 + 5/20 = 17/20。",
+      "imageDataUrl": "",
+      "source": "demo",
+      "status": "pending",
+      "cause": {
+        "type": "分子分母分别相加（未通分）",
+        "evidence": "原答案 4/9 的分子 = 3+1，分母 = 5+4，同一类错误第三次出现",
+        "confirmed": false,
+        "note": ""
+      },
+      "review": { "stage": 0, "nextAt": "2026-12-28", "lastAt": null, "history": [] }
+    }
+  ],
+  "sessions": []
+}

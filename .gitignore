@@ -1,0 +1,21 @@
+# Local secrets / personal data (never commit)
+.env
+.env.*
+*.local.json
+config.local.js
+data/student-*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node (only used for local tests / preview)
+node_modules/
+npm-debug.log*
+
+# Generated exports
+exports/
+*.bak

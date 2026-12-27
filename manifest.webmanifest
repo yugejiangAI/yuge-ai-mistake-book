@@ -1,0 +1,19 @@
+{
+  "name": "裕哥AI错题本 · AI 错题学习工作台",
+  "short_name": "裕哥AI错题本",
+  "description": "拍照整理错题、分析错因、AI 一对一引导式辅导与互动黑板",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#3b6ef6",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
