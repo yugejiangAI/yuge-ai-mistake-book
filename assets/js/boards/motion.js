@@ -31,14 +31,14 @@ export function mountMotion(container) {
         <line x1="40" y1="104" x2="480" y2="104" stroke="#d4dceb" stroke-width="2" stroke-dasharray="6 6"/>
         <text x="40" y="130" font-size="11" fill="#64748b">甲地 0 km</text>
         <text x="480" y="130" text-anchor="end" font-size="11" fill="#64748b">乙地 ${distance} km</text>
-        ${met ? `<line x1="${xMeet}" y1="42" x2="${xMeet}" y2="112" stroke="#12b886" stroke-width="2" stroke-dasharray="4 3"/><text x="${xMeet}" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#0ca678">相遇点 ${m.fromA.toFixed(1)} km</text>` : ''}
+        ${met ? `<line x1="${xMeet}" y1="42" x2="${xMeet}" y2="112" stroke="#22b07d" stroke-width="2" stroke-dasharray="4 3"/><text x="${xMeet}" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#0ca678">相遇点 ${m.fromA.toFixed(1)} km</text>` : ''}
         <g transform="translate(${xA - 22}, 56)">
-          <rect x="0" y="0" width="44" height="24" rx="6" fill="#3b6ef6"/>
+          <rect x="0" y="0" width="44" height="24" rx="6" fill="#24a89c"/>
           <text x="22" y="16" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">甲</text>
           <circle cx="10" cy="26" r="5" fill="#1e293b"/><circle cx="34" cy="26" r="5" fill="#1e293b"/>
         </g>
         <g transform="translate(${xB - 22}, 56)">
-          <rect x="0" y="0" width="44" height="24" rx="6" fill="#ff922b"/>
+          <rect x="0" y="0" width="44" height="24" rx="6" fill="#ffad6b"/>
           <text x="22" y="16" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">乙</text>
           <circle cx="10" cy="26" r="5" fill="#1e293b"/><circle cx="34" cy="26" r="5" fill="#1e293b"/>
         </g>

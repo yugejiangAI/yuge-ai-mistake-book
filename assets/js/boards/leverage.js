@@ -21,15 +21,15 @@ export function mountLeverage(container) {
       <svg viewBox="0 0 350 205" class="motion-svg" role="img" aria-label="杠杆平衡实验">
         <path d="M175 165 L145 205 L205 205 Z" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
         <g transform="rotate(${angle} 175 160)">
-          <rect x="15" y="152" width="320" height="10" rx="5" fill="#3b6ef6"/>
+          <rect x="15" y="152" width="320" height="10" rx="5" fill="#24a89c"/>
           ${[-5, -4, -3, -2, -1, 1, 2, 3, 4, 5].map((i) => `<line x1="${175 + i * scale}" y1="152" x2="${175 + i * scale}" y2="162" stroke="#dbeafe" stroke-width="1.5"/>`).join('')}
           <g transform="translate(${xA}, 110)">
-            <rect x="-20" y="0" width="40" height="40" rx="7" fill="#ff922b"/>
+            <rect x="-20" y="0" width="40" height="40" rx="7" fill="#ffad6b"/>
             <text x="0" y="26" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">${fA}kg</text>
             <line x1="0" y1="40" x2="0" y2="52" stroke="#1e293b" stroke-width="2"/>
           </g>
           <g transform="translate(${xB}, 110)">
-            <rect x="-20" y="0" width="40" height="40" rx="7" fill="#20c997"/>
+            <rect x="-20" y="0" width="40" height="40" rx="7" fill="#5cc9a7"/>
             <text x="0" y="26" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">${fB}kg</text>
             <line x1="0" y1="40" x2="0" y2="52" stroke="#1e293b" stroke-width="2"/>
           </g>

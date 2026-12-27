@@ -6,12 +6,12 @@ const VERTICES = [
 ];
 
 const FACES = [
-  { name: '前', idx: [4, 5, 6, 7], color: '#4d7cff' },
-  { name: '后', idx: [1, 0, 3, 2], color: '#8267eb' },
-  { name: '左', idx: [0, 4, 7, 3], color: '#ff9f43' },
-  { name: '右', idx: [5, 1, 2, 6], color: '#ff6b8b' },
-  { name: '上', idx: [7, 6, 2, 3], color: '#20c997' },
-  { name: '下', idx: [0, 1, 5, 4], color: '#f7b731' },
+  { name: '前', idx: [4, 5, 6, 7], color: '#45b8ad' },
+  { name: '后', idx: [1, 0, 3, 2], color: '#7c9fe0' },
+  { name: '左', idx: [0, 4, 7, 3], color: '#ffb877' },
+  { name: '右', idx: [5, 1, 2, 6], color: '#f48fa4' },
+  { name: '上', idx: [7, 6, 2, 3], color: '#5cc9a7' },
+  { name: '下', idx: [0, 1, 5, 4], color: '#f5c96b' },
 ];
 
 const OPPOSITE = { 前: '后', 后: '前', 左: '右', 右: '左', 上: '下', 下: '上' };

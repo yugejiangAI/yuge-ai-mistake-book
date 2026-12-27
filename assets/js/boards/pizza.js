@@ -18,7 +18,7 @@ function pizzaSvg(cx, cy, r, totalSlices, filledSlices, label) {
   let parts = `<circle cx="${cx}" cy="${cy}" r="${r + 7}" fill="#f4e2c8"/>`;
   const step = 360 / totalSlices;
   for (let i = 0; i < totalSlices; i++) {
-    const fill = i < filledSlices ? (i % 2 ? '#ffb347' : '#ff9f43') : '#fff4e2';
+    const fill = i < filledSlices ? (i % 2 ? '#ffc98a' : '#ffb877') : '#fff7ec';
     parts += `<path d="${sector(cx, cy, r, i * step, (i + 1) * step)}" fill="${fill}" stroke="#c97b2c" stroke-width="1.6"/>`;
   }
   parts += `<circle cx="${cx}" cy="${cy}" r="5" fill="#e6772e"/>`;
@@ -61,7 +61,7 @@ export function mountPizza(container, options = {}) {
       <div class="pizza-stage">
         <svg viewBox="0 0 520 232" class="pizza-svg" role="img" aria-label="两个披萨的分数切分图">
           ${pizzaSvg(132, 102, 76, Math.min(d1 + extraCuts, 60), Math.min(c1, Math.min(d1 + extraCuts, 60)), `${fa.n}/${fa.d} = ${showCommon ? `${c1}/${common}` : `${fa.n} 块`}`)}
-          <text x="260" y="108" text-anchor="middle" font-size="30" font-weight="800" fill="#3b6ef6">+</text>
+          <text x="260" y="108" text-anchor="middle" font-size="30" font-weight="800" fill="#24a89c">+</text>
           ${pizzaSvg(388, 102, 76, Math.min(d2 + extraCuts, 60), Math.min(c2, Math.min(d2 + extraCuts, 60)), `${fb.n}/${fb.d} = ${showCommon ? `${c2}/${common}` : `${fb.n} 块`}`)}
         </svg>
       </div>
